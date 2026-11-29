@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="pibulus — Pocket Tools for Nice People">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B9D"/>
+      <stop offset="33%" stop-color="#FFD400"/>
+      <stop offset="66%" stop-color="#5CE1A6"/>
+      <stop offset="100%" stop-color="#B197FC"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#FF6B9D" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#18131B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="82%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#5CE1A6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#18131B" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ascii {
+        font-family: "JetBrains Mono", "SF Mono", "Fira Code", Menlo, Consolas, monospace;
+        font-size: 22px;
+        font-weight: 700;
+        white-space: pre;
+      }
+      .meta {
+        font-family: "JetBrains Mono", "SF Mono", Menlo, monospace;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        fill: #B8A9BC;
+      }
+      .sub {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        fill: #FAF4EB;
+      }
+    </style>
+  </defs>
+
+  <rect x="10" y="10" width="846" height="236" rx="18" fill="#0D0A0F" opacity="0.45"/>
+  <rect x="3" y="3" width="846" height="236" rx="18" fill="#18131B" stroke="url(#borderGrad)" stroke-width="3"/>
+  <rect x="5" y="5" width="842" height="232" rx="16" fill="url(#glowL)"/>
+  <rect x="5" y="5" width="842" height="232" rx="16" fill="url(#glowR)"/>
+
+  <circle cx="28" cy="24" r="5.5" fill="#FF6B9D"/>
+  <circle cx="46" cy="24" r="5.5" fill="#FFD400"/>
+  <circle cx="64" cy="24" r="5.5" fill="#5CE1A6"/>
+  <text x="832" y="28" text-anchor="end" class="meta">FIGLET × LOLCAT · MELBOURNE</text>
+  <line x1="18" y1="40" x2="834" y2="40" stroke="#FAF4EB" stroke-opacity="0.10" stroke-width="1"/>
+
+  <text x="185.8" y="74.0" class="ascii" xml:space="preserve">           <tspan fill="#fe898a">_</tspan> <tspan fill="#fc799d">_</tspan><tspan fill="#f872a8">_</tspan>          <tspan fill="#967efd">_</tspan><tspan fill="#8c87fe">_</tspan>          </text>
+  <text x="185.8" y="98.0" class="ascii" xml:space="preserve">    <tspan fill="#eebb68">_</tspan><tspan fill="#f4b06d">_</tspan><tspan fill="#f9a573">_</tspan><tspan fill="#fc9b7a">_</tspan>  <tspan fill="#fd7f95">(</tspan><tspan fill="#fb77a0">_</tspan><tspan fill="#f770aa">)</tspan> <tspan fill="#eb67bf">/</tspan><tspan fill="#e464ca">_</tspan>  <tspan fill="#c864e5">_</tspan><tspan fill="#be67ec">_</tspan>  <tspan fill="#9e78fb">_</tspan><tspan fill="#9480fe">_</tspan><tspan fill="#8a89fe">/</tspan> <tspan fill="#799cfc">/</tspan><tspan fill="#72a7f8">_</tspan>  <tspan fill="#65c6e6">_</tspan><tspan fill="#63d0de">_</tspan><tspan fill="#63dad5">_</tspan><tspan fill="#64e3cb">_</tspan><tspan fill="#66eac1">_</tspan><tspan fill="#6af1b7">_</tspan><tspan fill="#6ff6ac">_</tspan></text>
+  <text x="185.8" y="122.0" class="ascii" xml:space="preserve">   <tspan fill="#f5ae6e">/</tspan> <tspan fill="#fd997c">_</tspan><tspan fill="#fe8f85">_</tspan> <tspan fill="#fd7d98">\</tspan><tspan fill="#fa75a2">/</tspan> <tspan fill="#f06ab7">/</tspan> <tspan fill="#e264cc">_</tspan><tspan fill="#d963d6">_</tspan> <tspan fill="#c665e7">\</tspan><tspan fill="#bb68ee">/</tspan> <tspan fill="#a673f9">/</tspan> <tspan fill="#9282fe">/</tspan> <tspan fill="#7f94fe">/</tspan> <tspan fill="#71a9f7">/</tspan> <tspan fill="#67beec">/</tspan> <tspan fill="#63d3dc">/</tspan> <tspan fill="#64e4c9">/</tspan> <tspan fill="#6bf2b4">_</tspan><tspan fill="#71f7aa">_</tspan><tspan fill="#77fb9f">_</tspan><tspan fill="#7ffe95">/</tspan></text>
+  <text x="185.8" y="146.0" class="ascii" xml:space="preserve">  <tspan fill="#fba176">/</tspan> <tspan fill="#fe8d86">/</tspan><tspan fill="#fe8390">_</tspan><tspan fill="#fc7b9a">/</tspan> <tspan fill="#f56eaf">/</tspan> <tspan fill="#e865c4">/</tspan> <tspan fill="#d763d8">/</tspan><tspan fill="#ce63e0">_</tspan><tspan fill="#c465e8">/</tspan> <tspan fill="#ae6ef5">/</tspan> <tspan fill="#9a7bfd">/</tspan><tspan fill="#9084fe">_</tspan><tspan fill="#868dfe">/</tspan> <tspan fill="#76a1fa">/</tspan> <tspan fill="#6ab6f1">/</tspan> <tspan fill="#64cbe3">/</tspan><tspan fill="#63d5da">_</tspan><tspan fill="#63ded1">/</tspan> <tspan fill="#68edbc">(</tspan><tspan fill="#6cf3b2">_</tspan><tspan fill="#72f8a7">_</tspan>  <tspan fill="#8afe89">)</tspan> </text>
+  <text x="185.8" y="170.0" class="ascii" xml:space="preserve"> <tspan fill="#fe9480">/</tspan> <tspan fill="#fe8292">.</tspan><tspan fill="#fc7a9c">_</tspan><tspan fill="#f872a7">_</tspan><tspan fill="#f46db1">_</tspan><tspan fill="#ee68bc">/</tspan><tspan fill="#e765c6">_</tspan><tspan fill="#de63d0">/</tspan><tspan fill="#d563da">_</tspan><tspan fill="#cc64e2">.</tspan><tspan fill="#c166ea">_</tspan><tspan fill="#b76af1">_</tspan><tspan fill="#ac6ff6">_</tspan><tspan fill="#a276fa">/</tspan><tspan fill="#977dfd">\</tspan><tspan fill="#8d86fe">_</tspan><tspan fill="#848ffe">_</tspan><tspan fill="#7c99fd">,</tspan><tspan fill="#75a3fa">_</tspan><tspan fill="#6eaef5">/</tspan><tspan fill="#69b9f0">_</tspan><tspan fill="#66c3e9">/</tspan><tspan fill="#63cde1">\</tspan><tspan fill="#63d7d8">_</tspan><tspan fill="#63e0cf">_</tspan><tspan fill="#65e8c5">,</tspan><tspan fill="#69efba">_</tspan><tspan fill="#6df5af">/</tspan><tspan fill="#74f9a5">_</tspan><tspan fill="#7bfc9a">_</tspan><tspan fill="#83fe90">_</tspan><tspan fill="#8cfe87">_</tspan><tspan fill="#96fd7e">/</tspan>  </text>
+  <text x="185.8" y="194.0" class="ascii" xml:space="preserve"><tspan fill="#fe888b">/</tspan><tspan fill="#fe8094">_</tspan><tspan fill="#fb789e">/</tspan>                                  </text>
+
+  <line x1="18" y1="206" x2="834" y2="206" stroke="#FAF4EB" stroke-opacity="0.10" stroke-width="1"/>
+  <text x="430.0" y="228" text-anchor="middle" class="sub">POCKET TOOLS FOR NICE PEOPLE  ·  LOCAL-FIRST  ·  NO SUBSCRIPTIONS  ·  MADEBYPABLO.APP</text>
+</svg>
