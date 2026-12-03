@@ -5,7 +5,11 @@
 </p>
 
 <p align="center"><br>
-  Small, ethical tools for real people. <br>Made in Melbourne<br/>
+  I build small, ethical tools for real people. Melbourne based. <br>SOFTWARE IS POLITICS. FREE PALESTINE.
+
+<br/>
+
+
   <strong><a href="https://madebypablo.app">madebypablo.app</a></strong>
 </p>
 
@@ -87,13 +91,5 @@
 - **[Is It Going To Rain](https://isitgoingtorain.app):** One-tap umbrella check for your local sky or any city.
 
 </details>
-
----
-
-### Philosophy
-
-SOFTWARE IS POLITICS. FREE PALESTINE.
-
-`compression = simplicity = elegance = grace = joy`
 
 Hub: [madebypablo.app](https://madebypablo.app) · [yay.omg.lol](https://yay.omg.lol/)
