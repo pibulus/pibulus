@@ -23,19 +23,19 @@
     <td align="center" width="50%">
       <a href="https://ghostnote.rip"><img src="./assets/card-ghostnote.jpg" alt="Ghost Note indigo and magenta risoprint spirit board with planchette" /></a><br />
       <strong><a href="https://ghostnote.rip">Ghost Note</a></strong><br />
-      <sub>One daily omen on a digital spirit board</sub>
+      <sub>One daily reading on a digital spirit board</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="https://hexbloop.app"><img src="./assets/card-hexbloop.jpg" alt="Hexbloop native macOS moon-phase audio mangler interface" /></a><br />
       <strong><a href="https://hexbloop.app">Hexbloop</a></strong><br />
-      <sub>Moon-phase audio mangler for Mac</sub>
+      <sub>Digital mystical audio wrangler for Mac</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://corruptor.app"><img src="./assets/card-corruptor.png" alt="Corruptor glitch and databend studio with chaos slider" /></a><br />
       <strong><a href="https://corruptor.app">Corruptor</a></strong><br />
-      <sub>Drag a file in, drag it out wonderfully broken</sub>
+      <sub>Drag a file in, make it worse</sub>
     </td>
   </tr>
   <tr>
