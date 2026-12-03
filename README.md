@@ -5,9 +5,8 @@
 </p>
 
 <p align="center">
-  Small, friendly web and Mac tools built in Melbourne and Bangkok.<br />
-  No accounts, no subscriptions, no data hoarding. Pick one, use it, get on with your day.<br /><br />
-  <strong><a href="https://madebypablo.app">Try the live toybox at madebypablo.app</a></strong> · <strong>Open-source below</strong>
+  Small, ethical web and Mac tools built in Melbourne<br/>
+  <strong><a href="https://madebypablo.app">madebypablo.app</a></strong> · <strong>Open-source below</strong>
 </p>
 
 <table>
