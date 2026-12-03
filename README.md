@@ -5,8 +5,8 @@
 </p>
 
 <p align="center"><br>
-  Small, ethical web and Mac tools built in Melbourne<br/><br>
-  <strong><a href="https://madebypablo.app">madebypablo.app</a></strong> · <strong>anti-scale</strong>
+  Small, ethical tools for real people. <br>Made in Melbourne<br/>
+  <strong><a href="https://madebypablo.app">madebypablo.app</a></strong>
 </p>
 
 <table>
