@@ -4,9 +4,9 @@
   </a>
 </p>
 
-<p align="center">
-  Small, ethical web and Mac tools built in Melbourne<br/>
-  <strong><a href="https://madebypablo.app">madebypablo.app</a></strong> · <strong>Open-source below</strong>
+<p align="center"><br>
+  Small, ethical web and Mac tools built in Melbourne<br/><br>
+  <strong><a href="https://madebypablo.app">madebypablo.app</a></strong> · <strong>anti-scale</strong>
 </p>
 
 <table>
