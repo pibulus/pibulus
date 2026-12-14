@@ -1,8 +1,4 @@
-<p align="center">
-  <a href="https://madebypablo.app">
-    <img src="./assets/banner.svg" alt="pibulus — Pocket Tools for Nice People" width="860" />
-  </a>
-</p>
+
 
 <p align="center"><br>
   I build small, ethical tools for real people. Melbourne based. <br>SOFTWARE IS POLITICS. FREE PALESTINE.
